@@ -73,25 +73,14 @@ export const projects = [
     origin: {
       name: 'WeekWise',
       description:
-        'Margin started as WeekWise, a weekly planner for Penn State students that synced Canvas assignments through a browser extension and imported LionPATH class schedules. It was renamed Margin and rebuilt to work at any Canvas school, with a redesigned planner and tools for finding time before each deadline.',
-      url: 'https://tasks.jonathanmox.com',
-      label: 'tasks.jonathanmox.com',
+        'Margin’s first version, built for Penn State students. It was renamed Margin and rebuilt to work at any Canvas school.',
+      url: 'https://github.com/JayMox47/weekwise',
+      label: 'github.com/JayMox47/weekwise',
       image: '/assets/projects/weekwise.jpg',
       alt: 'WeekWise sample workspace with weekly course progress rings and an upcoming class.',
       width: 1280,
       height: 720,
     },
-  },
-  {
-    name: 'JobSpot',
-    description:
-      'A job and internship discovery app that brings live listings together and compares them with an editable skills and experience profile. It explains potential matches, supports focused searches, and keeps a shortlist of saved opportunities.',
-    url: 'https://jobs.jonathanmox.com',
-    label: 'jobs.jonathanmox.com',
-    image: '/assets/projects/jobspot.jpg',
-    alt: 'JobSpot dashboard with job discovery, profile matching, and saved jobs.',
-    width: 1280,
-    height: 720,
   },
   {
     name: 'NowSpinning',
@@ -103,5 +92,16 @@ export const projects = [
     alt: 'NowSpinning displaying Mac Miller’s I Love Life, Thank You with album artwork and a track list.',
     width: 1600,
     height: 920,
+  },
+  {
+    name: 'JobSpot',
+    description:
+      'A job and internship discovery app that brings live listings together and compares them with an editable skills and experience profile. It explains potential matches, supports focused searches, and keeps a shortlist of saved opportunities.',
+    url: 'https://jobs.jonathanmox.com',
+    label: 'jobs.jonathanmox.com',
+    image: '/assets/projects/jobspot.jpg',
+    alt: 'JobSpot dashboard with job discovery, profile matching, and saved jobs.',
+    width: 1280,
+    height: 720,
   },
 ];

@@ -33,9 +33,6 @@ export function ProjectList({
                   <ArrowUpRight size={19} aria-hidden="true" />
                 </a>
               </Heading>
-              <span className="project-number" aria-hidden="true">
-                0{index + 1}
-              </span>
             </div>
             <p>{project.description}</p>
             <a

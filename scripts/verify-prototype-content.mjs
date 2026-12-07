@@ -27,8 +27,11 @@ const rendered = normalize(
 const missing = [];
 let assertions = 0;
 // Text intentionally retired since the baseline. WeekWise became Margin, so its
-// standalone description was replaced by the origin story under the Margin entry.
+// standalone description was replaced by the origin story under the Margin entry,
+// and its link moved from tasks.jonathanmox.com to its GitHub repository.
 const retired = new Set([
+  'https://tasks.jonathanmox.com',
+  'tasks.jonathanmox.com',
   'A student planner that brings Canvas assignments, class schedules, and personal tasks into one weekly view. A browser extension syncs assignments, while calendars and course progress rings help keep deadlines in sight.',
 ]);
 const checkText = (value) => {
@@ -57,6 +60,7 @@ for (const path of ['app/page.tsx', 'app/projects/page.tsx']) {
             child.parent.name?.getText(source) === 'alt'
           ) {
             assertions++;
+            if (retired.has(value)) return;
             const expected = value
               .replace('../assets/', '/assets/')
               .replaceAll('&', '&amp;');

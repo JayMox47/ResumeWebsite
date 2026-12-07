@@ -131,10 +131,25 @@ img {
   gap: 20px;
 }
 .brand {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 12px;
   justify-self: start;
+}
+/* Soft zone of blur behind the name so it stays legible over scrolled content. */
+.brand::before,
+.header-contact::before {
+  content: '';
+  position: absolute;
+  inset: -22px -64px;
+  z-index: -1;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--background) 82%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  -webkit-mask-image: radial-gradient(closest-side, #000 65%, transparent);
+  mask-image: radial-gradient(closest-side, #000 65%, transparent);
 }
 .brand-mark {
   font-weight: 700;
@@ -175,6 +190,7 @@ img {
   box-shadow: inset 0 1px 0 #ffffff24;
 }
 .header-contact {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -486,11 +502,6 @@ h3 {
   transform: translate(4px, -4px);
   color: var(--accent);
 }
-.project-number {
-  font-size: 14px;
-  font-family: ui-monospace, SFMono-Regular, monospace;
-  color: #7d899a;
-}
 .project-copy p {
   font-size: 15px;
   line-height: 1.8;
@@ -520,8 +531,8 @@ h3 {
 }
 .project-origin {
   display: grid;
-  grid-template-columns: 132px minmax(0, 1fr);
-  gap: 16px;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 14px;
   align-items: center;
   margin-top: 18px;
   padding: 12px;
@@ -588,11 +599,8 @@ h3 {
 }
 @media (max-width: 560px) {
   .project-origin {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  .project-origin-preview {
-    max-width: 160px;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 12px;
   }
 }
 .contact-callout {
