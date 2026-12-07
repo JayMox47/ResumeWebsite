@@ -523,85 +523,37 @@ h3 {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.project-entry:has(.project-origin) {
-  align-items: start;
-}
 .project-entry:has(.project-origin) .project-preview img {
   object-position: top;
 }
 .project-origin {
   display: grid;
-  grid-template-columns: 104px minmax(0, 1fr);
-  gap: 14px;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 16px;
   align-items: center;
-  margin-top: 18px;
-  padding: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
   max-width: 780px;
-  background: #f7f9fc;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  transition:
-    border-color 0.2s var(--ease),
-    background-color 0.2s var(--ease);
+  border-top: 1px solid var(--border);
 }
-.project-origin:hover,
-.project-origin:focus-within {
-  border-color: #b8cceb;
-  background: #fff;
-}
-.project-origin-preview {
-  display: block;
-  border-radius: 6px;
-  overflow: hidden;
-  background: #edf1f8;
-  border: 1px solid #e0e5ee;
-}
-.project-origin-preview img {
+.project-origin img {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16/9;
   object-fit: cover;
-}
-.project-origin-title {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: -0.2px;
-}
-.project-origin-title svg {
-  color: #8d99ab;
-  transition:
-    transform 0.2s var(--ease),
-    color 0.2s var(--ease);
-}
-.project-origin:hover .project-origin-title svg {
-  transform: translate(3px, -3px);
-  color: var(--accent);
+  border-radius: 6px;
+  border: 1px solid #e0e5ee;
 }
 .project-copy .project-origin p {
-  font-size: 13.5px;
-  line-height: 1.65;
-  margin-top: 4px;
+  margin-top: 0;
+  font-size: 14px;
+  line-height: 1.6;
 }
-.project-origin-link {
-  display: inline-block;
-  margin-top: 6px;
-  color: var(--accent);
-  font-family: ui-monospace, SFMono-Regular, monospace;
-  font-size: 12.5px;
-}
-.project-origin-link:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-@media (max-width: 560px) {
-  .project-origin {
-    grid-template-columns: 88px minmax(0, 1fr);
-    gap: 12px;
-  }
+.project-origin strong {
+  display: block;
+  font-weight: 600;
+  color: var(--foreground);
 }
 .contact-callout {
   display: flex;

@@ -74,8 +74,6 @@ export const projects = [
       name: 'WeekWise',
       description:
         'Margin’s first version, built for Penn State students. It was renamed Margin and rebuilt to work at any Canvas school.',
-      url: 'https://github.com/JayMox47/weekwise',
-      label: 'github.com/JayMox47/weekwise',
       image: '/assets/projects/weekwise.jpg',
       alt: 'WeekWise sample workspace with weekly course progress rings and an upcoming class.',
       width: 1280,
