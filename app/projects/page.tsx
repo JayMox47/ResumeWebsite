@@ -5,7 +5,7 @@ export const dynamic = 'force-static';
 export const metadata: Metadata = {
   title: 'Projects | Jonathan Mox',
   description:
-    'Explore WeekWise, JobSpot, and NowSpinning: personal web projects by Jonathan Mox.',
+    'Explore Margin, JobSpot, and NowSpinning: personal web projects by Jonathan Mox.',
   icons: { icon: '/favicon.svg' },
 };
 export default function Projects() {

@@ -61,15 +61,26 @@ export const experience = [
 ];
 export const projects = [
   {
-    name: 'WeekWise',
+    name: 'Margin',
     description:
-      'A student planner that brings Canvas assignments, class schedules, and personal tasks into one weekly view. A browser extension syncs assignments, while calendars and course progress rings help keep deadlines in sight.',
-    url: 'https://tasks.jonathanmox.com',
-    label: 'tasks.jonathanmox.com',
-    image: '/assets/projects/weekwise.jpg',
-    alt: 'WeekWise sample workspace with weekly course progress rings and an upcoming class.',
-    width: 1280,
-    height: 720,
+      'A study planner for Canvas students that syncs assignments and class times into one week, then shows how many free hours are left before each deadline. A Chrome and Brave extension handles Canvas sync and adds a Margin panel inside Canvas, alongside grades, reminders, and an installable phone app.',
+    url: 'https://margintasks.com',
+    label: 'margintasks.com',
+    image: '/assets/projects/margin.jpg',
+    alt: 'Margin home page introducing a study planner for Canvas students, with a preview of the week view.',
+    width: 1440,
+    height: 900,
+    origin: {
+      name: 'WeekWise',
+      description:
+        'Margin started as WeekWise, a weekly planner for Penn State students that synced Canvas assignments through a browser extension and imported LionPATH class schedules. It was renamed Margin and rebuilt to work at any Canvas school, with a redesigned planner and tools for finding time before each deadline.',
+      url: 'https://tasks.jonathanmox.com',
+      label: 'tasks.jonathanmox.com',
+      image: '/assets/projects/weekwise.jpg',
+      alt: 'WeekWise sample workspace with weekly course progress rings and an upcoming class.',
+      width: 1280,
+      height: 720,
+    },
   },
   {
     name: 'JobSpot',

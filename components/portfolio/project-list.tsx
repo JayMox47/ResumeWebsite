@@ -47,6 +47,46 @@ export function ProjectList({
               {project.label}
               <ArrowUpRight size={13} aria-hidden="true" />
             </a>
+            {project.origin && (
+              <div className="project-origin">
+                <a
+                  className="project-origin-preview"
+                  href={project.origin.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Visit ${project.origin.name}`}
+                >
+                  <img
+                    src={project.origin.image}
+                    alt={project.origin.alt}
+                    width={project.origin.width}
+                    height={project.origin.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+                <div className="project-origin-copy">
+                  <a
+                    className="project-origin-title"
+                    href={project.origin.url}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {project.origin.name}
+                    <ArrowUpRight size={14} aria-hidden="true" />
+                  </a>
+                  <p>{project.origin.description}</p>
+                  <a
+                    className="project-origin-link"
+                    href={project.origin.url}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {project.origin.label}
+                  </a>
+                </div>
+              </div>
+            )}
           </div>
         </article>
       ))}
