@@ -33,9 +33,6 @@ export function ProjectList({
                   <ArrowUpRight size={19} aria-hidden="true" />
                 </a>
               </Heading>
-              <span className="project-number" aria-hidden="true">
-                0{index + 1}
-              </span>
             </div>
             <p>{project.description}</p>
             <a
@@ -47,6 +44,22 @@ export function ProjectList({
               {project.label}
               <ArrowUpRight size={13} aria-hidden="true" />
             </a>
+            {project.origin && (
+              <div className="project-origin">
+                <img
+                  src={project.origin.image}
+                  alt={project.origin.alt}
+                  width={project.origin.width}
+                  height={project.origin.height}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <p>
+                  <strong>{project.origin.name}</strong>{' '}
+                  {project.origin.description}
+                </p>
+              </div>
+            )}
           </div>
         </article>
       ))}

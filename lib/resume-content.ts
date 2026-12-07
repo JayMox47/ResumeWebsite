@@ -61,26 +61,24 @@ export const experience = [
 ];
 export const projects = [
   {
-    name: 'WeekWise',
+    name: 'Margin',
     description:
-      'A student planner that brings Canvas assignments, class schedules, and personal tasks into one weekly view. A browser extension syncs assignments, while calendars and course progress rings help keep deadlines in sight.',
-    url: 'https://tasks.jonathanmox.com',
-    label: 'tasks.jonathanmox.com',
-    image: '/assets/projects/weekwise.jpg',
-    alt: 'WeekWise sample workspace with weekly course progress rings and an upcoming class.',
-    width: 1280,
-    height: 720,
-  },
-  {
-    name: 'JobSpot',
-    description:
-      'A job and internship discovery app that brings live listings together and compares them with an editable skills and experience profile. It explains potential matches, supports focused searches, and keeps a shortlist of saved opportunities.',
-    url: 'https://jobs.jonathanmox.com',
-    label: 'jobs.jonathanmox.com',
-    image: '/assets/projects/jobspot.jpg',
-    alt: 'JobSpot dashboard with job discovery, profile matching, and saved jobs.',
-    width: 1280,
-    height: 720,
+      'A study planner for Canvas students that syncs assignments and class times into one week, then shows how many free hours are left before each deadline. A Chrome and Brave extension handles Canvas sync and adds a Margin panel inside Canvas, alongside grades, reminders, and an installable phone app.',
+    url: 'https://margintasks.com',
+    label: 'margintasks.com',
+    image: '/assets/projects/margin.jpg',
+    alt: 'Margin home page introducing a study planner for Canvas students, with a preview of the week view.',
+    width: 1440,
+    height: 900,
+    origin: {
+      name: 'WeekWise',
+      description:
+        'Margin’s first version, built for Penn State students. It was renamed Margin and rebuilt to work at any Canvas school.',
+      image: '/assets/projects/weekwise.jpg',
+      alt: 'WeekWise sample workspace with weekly course progress rings and an upcoming class.',
+      width: 1280,
+      height: 720,
+    },
   },
   {
     name: 'NowSpinning',
@@ -92,5 +90,16 @@ export const projects = [
     alt: 'NowSpinning displaying Mac Miller’s I Love Life, Thank You with album artwork and a track list.',
     width: 1600,
     height: 920,
+  },
+  {
+    name: 'JobSpot',
+    description:
+      'A job and internship discovery app that brings live listings together and compares them with an editable skills and experience profile. It explains potential matches, supports focused searches, and keeps a shortlist of saved opportunities.',
+    url: 'https://jobs.jonathanmox.com',
+    label: 'jobs.jonathanmox.com',
+    image: '/assets/projects/jobspot.jpg',
+    alt: 'JobSpot dashboard with job discovery, profile matching, and saved jobs.',
+    width: 1280,
+    height: 720,
   },
 ];

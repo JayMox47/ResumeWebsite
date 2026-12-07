@@ -131,10 +131,25 @@ img {
   gap: 20px;
 }
 .brand {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 12px;
   justify-self: start;
+}
+/* Soft zone of blur behind the name so it stays legible over scrolled content. */
+.brand::before,
+.header-contact::before {
+  content: '';
+  position: absolute;
+  inset: -22px -64px;
+  z-index: -1;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--background) 82%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  -webkit-mask-image: radial-gradient(closest-side, #000 65%, transparent);
+  mask-image: radial-gradient(closest-side, #000 65%, transparent);
 }
 .brand-mark {
   font-weight: 700;
@@ -175,6 +190,7 @@ img {
   box-shadow: inset 0 1px 0 #ffffff24;
 }
 .header-contact {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -486,11 +502,6 @@ h3 {
   transform: translate(4px, -4px);
   color: var(--accent);
 }
-.project-number {
-  font-size: 14px;
-  font-family: ui-monospace, SFMono-Regular, monospace;
-  color: #7d899a;
-}
 .project-copy p {
   font-size: 15px;
   line-height: 1.8;
@@ -511,6 +522,38 @@ h3 {
 .project-link:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+.project-entry:has(.project-origin) .project-preview img {
+  object-position: top;
+}
+.project-origin {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 18px;
+  max-width: 780px;
+  border-top: 1px solid var(--border);
+}
+.project-origin img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e0e5ee;
+}
+.project-copy .project-origin p {
+  margin-top: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.project-origin strong {
+  display: block;
+  font-weight: 600;
+  color: var(--foreground);
 }
 .contact-callout {
   display: flex;
